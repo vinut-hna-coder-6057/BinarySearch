@@ -1,0 +1,41 @@
+🟢 Meta — Binary Search ( Feed Ranking )
+
+🧠 Idea
+
+Use binary search to find the threshold score for showing posts
+
+📍 Where
+Feed ranking (Instagram, Facebook)
+Content filtering
+🎯 Scenario
+
+👉 “Show posts with score ≥ threshold”
+
+⚙️ How It Works
+Each post gets a ranking score (likes, comments, relevance)
+Posts are sorted by score
+Binary search finds the cutoff (threshold)
+
+👉 Binary search on boundary (≥ score)
+
+💡 Example
+Scores: [30, 50, 60, 70, 85, 90]
+
+Threshold = 70
+
+Output:
+[70, 85, 90]
+🧾 Pseudocode
+low = 0, high = n-1
+
+while low <= high:
+    mid = (low + high) / 2
+
+    if arr[mid] >= threshold:
+        answer = mid
+        high = mid - 1
+    else:
+        low = mid + 1
+🎯 Key Insight
+
+👉 Binary search quickly finds the cutoff point to display only relevant posts
