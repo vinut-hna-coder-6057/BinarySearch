@@ -1,0 +1,42 @@
+🟢 Tesla — Binary Search (Battery Optimization)
+🧠 Idea
+
+Use binary search to find the minimum charge level required for a safe trip
+
+📍 Where
+Battery management system
+Range prediction
+🎯 Scenario
+
+👉 “Find minimum battery charge needed to reach destination”
+
+⚙️ How It Works
+Try different charge levels
+Check if car can reach destination
+Narrow down to minimum valid charge
+
+👉 Binary search on answer (feasibility check)
+
+💡 Example
+Charge (%): 20, 30, 40, 50
+
+Check:
+20 → ❌ cannot reach  
+30 → ❌ cannot reach  
+40 → ✅ can reach  
+50 → ✅ can reach  
+
+Answer = 40%
+
+🧾 Pseudocode
+
+low = 0, high = 100
+
+while low <= high:
+    mid = (low + high) / 2
+
+    if canReach(mid):
+        answer = mid
+        high = mid - 1
+    else:
+        low = mid + 1
