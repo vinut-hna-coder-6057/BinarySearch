@@ -1,0 +1,41 @@
+🟢 Apple — Binary Search (Contacts Search)
+
+🧠 Idea
+
+Use binary search to quickly find a contact in a sorted list of names
+
+📍 Where
+iPhone Contacts app
+Phone dial/search feature
+🎯 Scenario
+
+👉 “Find contact ‘John’”
+
+⚙️ How It Works
+
+Contacts are stored in alphabetical order
+Instead of checking each contact ❌
+Binary search jumps to middle and narrows search ✅
+
+👉 Binary search on exact value
+
+💡 Example
+
+Contacts: [Alice, Bob, Charlie, John, Mike]
+
+Find "John" → found quickly using binary search
+🧾 Pseudocode
+low = 0, high = n-1
+
+while low <= high:
+    mid = (low + high) / 2
+
+    if contacts[mid] == target:
+        return found
+    else if contacts[mid] < target:
+        low = mid + 1
+    else:
+        high = mid - 1
+🎯 Key Insight
+
+👉 Binary search avoids scanning all contacts and ensures fast lookup even with large lists
