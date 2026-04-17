@@ -1,0 +1,45 @@
+🟢 Airbnb — Binary Search (Booking Optimization)
+🧠 Idea
+
+Use binary search to find the minimum nights required that satisfy booking conditions
+
+📍 Where
+Booking system
+Availability & pricing rules
+🎯 Scenario
+
+👉 “Find minimum nights required to allow booking”
+
+⚙️ How It Works
+Try different values of nights
+Check if booking is allowed
+Narrow down to minimum valid value
+
+👉 Binary search on answer (feasibility check)
+
+💡 Example
+Nights: 1, 2, 3, 4, 5
+
+Check:
+1 → ❌ not allowed  
+2 → ❌ not allowed  
+3 → ✅ allowed  
+4 → ✅ allowed  
+
+Answer = 3
+
+🧾 Pseudocode
+
+low = 1, high = max_nights
+
+while low <= high:
+    mid = (low + high) / 2
+
+    if isValid(mid):
+        answer = mid
+        high = mid - 1
+    else:
+        low = mid + 1
+🎯 Key Insight
+
+👉 Binary search efficiently finds the minimum value that satisfies booking rules
