@@ -1,0 +1,25 @@
+🟢 RedBus — Binary Search
+🧠 Idea
+
+Use binary search to find available buses efficiently
+
+📍 Where
+Bus timing search
+Seat availability
+🎯 Scenario
+
+👉 “Find buses after 6:00 PM”
+
+⚙️ How It Works
+Bus timings stored in sorted order
+Binary search finds first bus ≥ 6:00 PM
+
+👉 Binary search on time boundary
+
+💡 Example
+Timings: [4:00, 5:30, 6:00, 7:00]
+
+Find ≥ 6:00 → [6:00, 7:00]
+🔥 One Line
+
+👉 RedBus uses binary search to quickly find buses based on time filters 🚀
