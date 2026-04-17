@@ -1,0 +1,41 @@
+🟢 Uber — Binary Search (Pricing Optimization)
+🧠 Idea
+
+Find the minimum price at which a driver accepts a ride
+
+📍 Where
+Dynamic pricing (surge pricing)
+Ride matching system
+🎯 Scenario
+
+👉 “Find minimum price where driver accepts”
+
+⚙️ How It Works
+Try different price values
+Check if driver accepts
+Narrow down to minimum valid price
+
+👉 Binary Search on Answer (feasibility check)
+
+💡 Example
+Prices: 100, 200, 300, 400
+
+100 → ❌  
+200 → ❌  
+300 → ✅  
+400 → ✅  
+
+Answer = 300
+
+🧾 Pseudocode
+
+low = min_price, high = max_price
+
+while low <= high:
+    mid = (low + high) / 2
+
+    if isAccepted(mid):
+        answer = mid
+        high = mid - 1
+    else:
+        low = mid + 1
