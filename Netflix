@@ -1,0 +1,40 @@
+🟢 Netflix — Binary Search (Optimization)
+🧠 Idea
+
+Use binary search on answer space to find optimal values efficiently
+
+📍 Where
+Video buffering optimization
+Streaming performance tuning
+🎯 Scenario
+
+👉 “Find optimal buffer size for smooth streaming”
+
+⚙️ How It Works
+Try different buffer sizes (e.g., 1s, 2s, 3s…)
+Check if streaming is smooth
+Narrow down to minimum valid buffer
+
+👉 Binary search on answer (feasibility check)
+
+💡 Example
+Buffer sizes: 1, 2, 3, 4, 5
+
+Check:
+1 → buffering ❌  
+2 → buffering ❌  
+3 → smooth ✅  
+4 → smooth ✅  
+
+Answer = 3 (minimum valid)
+🧾 Pseudocode
+low = 1, high = max_buffer
+
+while low <= high:
+    mid = (low + high) / 2
+
+    if isValid(mid):
+        answer = mid
+        high = mid - 1
+    else:
+        low = mid + 1
