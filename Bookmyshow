@@ -1,0 +1,25 @@
+🟢 BookMyShow — Binary Search
+🧠 Idea
+
+Use binary search to find available seats or show timings
+
+📍 Where
+Movie show timings
+Seat selection
+🎯 Scenario
+
+👉 “Find next available show after 7 PM”
+
+⚙️ How It Works
+Show timings sorted
+Binary search finds first show ≥ 7 PM
+
+👉 Binary search on boundary
+
+💡 Example
+Shows: [5 PM, 6 PM, 7 PM, 9 PM]
+
+Find ≥ 7 PM → [7 PM, 9 PM]
+🔥 One Line
+
+👉 BookMyShow uses binary search to efficiently locate show timings and availability 🚀
