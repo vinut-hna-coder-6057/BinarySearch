@@ -1,0 +1,36 @@
+🟢 Microsoft — File Systems (Binary Search)
+🧠 Idea
+
+Use binary search to quickly locate files in sorted directory/index structures
+
+📍 Where
+Windows File System (NTFS)
+File/directory lookup
+🎯 Scenario
+
+👉 “Find a file named report.txt in a folder”
+
+⚙️ How It Works
+Files are stored in sorted order (by name/index)
+Instead of checking every file ❌
+System uses binary search to locate file quickly ✅
+
+💡 Example
+Files: [a.txt, b.txt, c.txt, report.txt, z.txt]
+
+Find "report.txt"
+
+→ Jump to middle → narrow search → found
+
+🧾 Pseudocode
+low = 0, high = n-1
+
+while low <= high:
+    mid = (low + high) / 2
+
+    if files[mid] == target:
+        return found
+    else if files[mid] < target:
+        low = mid + 1
+    else:
+        high = mid - 1
